@@ -1,5 +1,5 @@
 -r requirements.txt
-playwright==1.65.2
+playwright==1.65.3
 greenlet==3.5.6
 pyee==16.1.0
 typing-extensions==4.16.0
