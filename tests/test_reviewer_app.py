@@ -660,7 +660,7 @@ class GitAncestryTests(unittest.TestCase):
 
 class WorkflowContractTests(unittest.TestCase):
     CHECKOUT='actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
-    TOKEN='actions/create-github-app-token@64ab729a6294000f5aa4a4bc0b73d1f32bc45510'
+    TOKEN='actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc'
     RECEIPT="github.event_name != 'workflow_dispatch' || inputs.mode == 'receipt'"
     QUALIFY="github.event_name == 'workflow_dispatch' && (inputs.mode == 'app' || inputs.mode == 'app-current')"
     WRITE="github.event_name != 'workflow_dispatch' && vars.REVIEWER_APP_ENABLED == 'true'"
