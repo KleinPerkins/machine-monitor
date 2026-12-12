@@ -3,5 +3,5 @@ pyinstaller==6.22.3
 altgraph==0.17.5
 macholib==1.16.4
 packaging==26.4
-pyinstaller-hooks-contrib==2026.10
+pyinstaller-hooks-contrib==2026.11
 setuptools==84.2.1
